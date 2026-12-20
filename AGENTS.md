@@ -65,6 +65,7 @@ make docs role=rolename      # Generate docs for a specific role
 ```bash
 make changelog.lint          # Lint changelog fragments
 make changelog.release       # Generate changelog for release
+make version v=X.Y.Z         # Prepare release X.Y.Z (see CONTRIBUTING.md, no commit, no tag)
 ```
 
 ### Cleanup

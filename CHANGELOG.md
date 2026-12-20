@@ -2,9 +2,12 @@
 
 **Topics**
 
-- <a href="#v1-3-0">v1\.3\.0</a>
+- <a href="#v1-3-2">v1\.3\.2</a>
     - <a href="#minor-changes">Minor Changes</a>
     - <a href="#breaking-changes">Breaking Changes</a>
+- <a href="#v1-3-0">v1\.3\.0</a>
+    - <a href="#minor-changes-1">Minor Changes</a>
+    - <a href="#breaking-changes-1">Breaking Changes</a>
     - <a href="#bugfixes">Bugfixes</a>
 - <a href="#v1-2-0">v1\.2\.0</a>
     - <a href="#release-summary">Release Summary</a>
@@ -14,10 +17,24 @@
     - <a href="#major-changes-1">Major Changes</a>
 - <a href="#v1-0-0">v1\.0\.0</a>
 
+<a id="v1-3-2"></a>
+## v1\.3\.2
+
+<a id="minor-changes"></a>
+### Minor Changes
+
+* collection \- bumped the dependencies <code>community\.docker</code> to 5\.4\.2\, <code>ansible\.posix</code> to 2\.2\.2\, and <code>containers\.podman</code> to 1\.21\.2\.
+
+<a id="breaking-changes"></a>
+### Breaking Changes
+
+* collection \- raised the minimum ansible\-core version to 2\.20\.0\.
+* docker \- renamed the tags <code>docker\_install</code>\, <code>docker\_services</code> and <code>docker\_configure</code> to <code>calopsys\_docker\_install</code>\, <code>calopsys\_docker\_services</code> and <code>calopsys\_docker\_configure</code>\.
+
 <a id="v1-3-0"></a>
 ## v1\.3\.0
 
-<a id="minor-changes"></a>
+<a id="minor-changes-1"></a>
 ### Minor Changes
 
 * podman \- added the variable <code>calopsys\_podman\_application\_rollback\_enabled</code>\. When a deployment fails\, the role restores the previous application directory\.
@@ -29,7 +46,7 @@
 * podman \- the systemd unit starts the application with an ExecStart script\. The script waits until all containers are healthy\.
 * podman \- the systemd unit stops the application with <code>podman\-compose stop</code> in <code>ExecStop</code> and <code>podman\-compose down</code> in <code>ExecStopPost</code>\.
 
-<a id="breaking-changes"></a>
+<a id="breaking-changes-1"></a>
 ### Breaking Changes
 
 * podman \- the role removed the variable <code>calopsys\_podman\_application\_sdnotify</code>\.
