@@ -1,7 +1,7 @@
 <!-- BEGIN_ANSIBLE_DOCS -->
 # Ansible Role: calopsys.containers.podman
 Version: 1.3.0
-This role deploys a rootless podman base on a Debian system
+This role deploys a rootless Podman base on a Debian system.
 
 Tags: system, linux, containers, podman, rootless
 

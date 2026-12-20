@@ -5,7 +5,7 @@
     state: directory
     owner: root
     group: root
-    mode: "750"
+    mode: "0750"
 
 - name: "Deploy compose template."
   ansible.builtin.template:
@@ -13,5 +13,5 @@
     dest: "{{ calopsys_docker_compose_workdir }}/compose.yml"
     owner: root
     group: root
-    mode: "400"
+    mode: "0400"
   notify: "docker-compose up"

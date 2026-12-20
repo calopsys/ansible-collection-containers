@@ -32,8 +32,8 @@ make test.sanity
 
 ### Molecule Tests
 
-This collection uses [Molecule](https://molecule.readthedocs.io/) for integration testing with podman. Molecule provides:
-- Container-based test instances
+This collection uses [Molecule](https://molecule.readthedocs.io/) for integration testing with Lima virtual machines. Molecule provides:
+- Lima virtual machine test instances
 - Automatic idempotency verification (runs the role twice to ensure no changes on second run)
 - Verification tests after converge
 

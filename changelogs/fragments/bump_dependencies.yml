@@ -1,0 +1,4 @@
+---
+minor_changes:
+  - collection - bumped the dependencies ``community.docker`` to 5.4.2, ``ansible.posix`` to 2.2.2,
+    and ``containers.podman`` to 1.21.2.

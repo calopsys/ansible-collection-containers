@@ -6,7 +6,7 @@ lint:
 
 .PHONY: test.sanity
 test.sanity: clean
-	ansible-test sanity --docker -v
+	ansible-test sanity --docker -v --exclude LICENSE
 
 .PHONY: test
 test: lint test.sanity molecule
@@ -70,11 +70,11 @@ clean:
 .PHONY: docs
 docs: clean
 ifdef role
-	aar-doc roles/$(role) defaults; \
+	aar-doc roles/$(role) defaults && \
 	aar-doc --output-file REFERENCE.md roles/$(role) markdown;
 else
 	@for r in $(shell ls roles/ 2>/dev/null); do \
-		aar-doc roles/$$r defaults; \
+		aar-doc roles/$$r defaults && \
 		aar-doc --output-file REFERENCE.md roles/$$r markdown; \
 	done
 endif

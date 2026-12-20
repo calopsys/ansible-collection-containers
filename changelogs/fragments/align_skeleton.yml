@@ -1,0 +1,5 @@
+---
+breaking_changes:
+  - collection - raised the minimum ansible-core version to 2.20.0.
+  - docker - renamed the tags ``docker_install``, ``docker_services`` and ``docker_configure`` to
+    ``calopsys_docker_install``, ``calopsys_docker_services`` and ``calopsys_docker_configure``.

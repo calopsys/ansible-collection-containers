@@ -4,7 +4,7 @@ An Ansible collection for the `calopsys` namespace.
 
 ## Requirements
 
-- Ansible Core >= 2.18.0
+- Ansible Core >= 2.20.0
 - Target: Debian-based systems
 
 ## Installation
@@ -15,7 +15,7 @@ Create a `galaxy_requirements.yml` file:
 collections:
   - name: git@github.com:calopsys/ansible-collection-containers.git
     type: git
-    version: "1.2.0"
+    version: "1.3.0"
 ```
 
 Then run:
@@ -48,7 +48,7 @@ make molecule role=docker   # Run molecule tests for a specific role
 make test                     # Run lint, sanity, and molecule tests
 ```
 
-Molecule tests use podman and include idempotency verification (runs the role twice to ensure no changes on second run).
+Molecule tests use Lima virtual machines and include idempotency verification (runs the role twice to ensure no changes on second run).
 
 ### Building
 ```bash
