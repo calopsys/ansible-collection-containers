@@ -1,3 +1,0 @@
----
-minor_changes:
-  - collection - the dependencies install from their git repositories instead of Ansible Galaxy, with pinned commits.

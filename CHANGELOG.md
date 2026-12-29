@@ -2,11 +2,13 @@
 
 **Topics**
 
-- <a href="#v1-3-2">v1\.3\.2</a>
+- <a href="#v1-3-3">v1\.3\.3</a>
     - <a href="#minor-changes">Minor Changes</a>
+- <a href="#v1-3-2">v1\.3\.2</a>
+    - <a href="#minor-changes-1">Minor Changes</a>
     - <a href="#breaking-changes">Breaking Changes</a>
 - <a href="#v1-3-0">v1\.3\.0</a>
-    - <a href="#minor-changes-1">Minor Changes</a>
+    - <a href="#minor-changes-2">Minor Changes</a>
     - <a href="#breaking-changes-1">Breaking Changes</a>
     - <a href="#bugfixes">Bugfixes</a>
 - <a href="#v1-2-0">v1\.2\.0</a>
@@ -17,10 +19,18 @@
     - <a href="#major-changes-1">Major Changes</a>
 - <a href="#v1-0-0">v1\.0\.0</a>
 
+<a id="v1-3-3"></a>
+## v1\.3\.3
+
+<a id="minor-changes"></a>
+### Minor Changes
+
+* collection \- the dependencies install from their git repositories instead of Ansible Galaxy\, with pinned commits\.
+
 <a id="v1-3-2"></a>
 ## v1\.3\.2
 
-<a id="minor-changes"></a>
+<a id="minor-changes-1"></a>
 ### Minor Changes
 
 * collection \- bumped the dependencies <code>community\.docker</code> to 5\.4\.2\, <code>ansible\.posix</code> to 2\.2\.2\, and <code>containers\.podman</code> to 1\.21\.2\.
@@ -34,7 +44,7 @@
 <a id="v1-3-0"></a>
 ## v1\.3\.0
 
-<a id="minor-changes-1"></a>
+<a id="minor-changes-2"></a>
 ### Minor Changes
 
 * podman \- added the variable <code>calopsys\_podman\_application\_rollback\_enabled</code>\. When a deployment fails\, the role restores the previous application directory\.
