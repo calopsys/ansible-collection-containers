@@ -15,10 +15,10 @@ version: 1.3.2
 description: Installs, manages and configures container engines on Debian systems.
 dependencies:
   # ansible-lint installs the entries one by one: community.docker needs this one first
-  git+https://github.com/ansible-collections/community.library_inventory_filtering.git: "1.1.5"
-  git+https://github.com/ansible-collections/community.docker.git: "5.4.2"
-  git+https://github.com/ansible-collections/ansible.posix.git: "2.2.2"
-  git+https://github.com/containers/ansible-podman-collections.git: "1.21.2"
+  git+https://github.com/ansible-collections/community.library_inventory_filtering.git: "5f70dd8678885157cb186e8b64382a30cab3e12f"  # 1.1.5
+  git+https://github.com/ansible-collections/community.docker.git: "ade613b433b4511d918141ad926b88b5c623a207"  # 5.4.2
+  git+https://github.com/ansible-collections/ansible.posix.git: "e98d9a0756458be1ac710988498000973889075c"  # 2.2.2
+  git+https://github.com/containers/ansible-podman-collections.git: "ce4ffb26664ff016927abe6e1afa2f7aa1957d2d"  # 1.21.2
 build_ignore:
   - .gitignore
   - .ansible-lint
